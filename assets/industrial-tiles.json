@@ -1,0 +1,147 @@
+{
+  "tiles": [
+    {
+      "sprite": {
+        "name": "purple_stripe",
+        "filename": "industrial.png",
+        "location": [64, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "dark_x",
+        "filename": "industrial.png",
+        "location": [128, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "metal_box",
+        "filename": "industrial.png",
+        "location": [192, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "large_metal_top_left",
+        "filename": "industrial.png",
+        "location": [256, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "large_metal_top_middle",
+        "filename": "industrial.png",
+        "location": [320, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "large_metal_top_right",
+        "filename": "industrial.png",
+        "location": [384, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "medium_metal_top_left",
+        "filename": "industrial.png",
+        "location": [448, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "medium_metal_top_right",
+        "filename": "industrial.png",
+        "location": [512, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "orange_warning",
+        "filename": "industrial.png",
+        "location": [576, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name": "brighter_metal",
+        "filename": "industrial.png",
+        "location": [640, 0],
+        "size": [58, 58],
+        "scale": 1.103,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": ""
+    },
+    {
+      "sprite": {
+        "name" : "doorway",
+        "filename": "industrial.png",
+        "location": [64, 16],
+        "size": [16, 16],
+        "scale": 4,
+        "number_of_frames": 1,
+        "dt_per_frame": -1
+      },
+      "blocking": true,
+      "event_name": "next_level"
+    }
+  ]
+}
