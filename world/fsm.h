@@ -7,8 +7,8 @@ class Action;
 enum class ActionType;
 class State;
 
-enum class StateType {Standing, InAir, Running};
-enum class Transition {Jump, Stop, Move};
+enum class StateType {Playing, Silent};
+enum class Transition {Key_Press, Key_Release};
 
 using Transitions = std::map<std::pair<StateType, Transition>, StateType>;
 using States = std::map<StateType, State*>;

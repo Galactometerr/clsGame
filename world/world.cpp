@@ -11,8 +11,8 @@
 #include "audio.h"
 #include "events.h"
 
-World::World(const Level& level, Audio& audio, Events events)
-    : tilemap{level.width, level.height}, audio{&audio}, events{events} {
+World::World(const Level& level, Audio& audio, GameObject* player, Events events)
+    : tilemap{level.width, level.height}, audio{&audio}, player{player}, events{events} {
     load_level(level);
 }
 
@@ -28,30 +28,6 @@ bool World::collides(const Vec<float>& position) const {
     int x = std::floor(position.x);
     int y = std::floor(position.y);
     return tilemap(x, y).blocking;
-}
-
-
-GameObject* World::create_player(Level level) {
-    // Create FSM
-    Transitions transitions = {
-        {{StateType::Standing, Transition::Jump}, StateType::InAir},
-        {{StateType::InAir, Transition::Stop}, StateType::Standing},
-        {{StateType::Standing, Transition::Move}, StateType::Running},
-        {{StateType::Running, Transition::Stop}, StateType::Standing},
-        {{StateType::Running, Transition::Jump}, StateType::InAir}
-    };
-    States states = {
-        {StateType::Standing, new Standing()},
-        {StateType::InAir, new InAir()},
-        {StateType::Running, new Running()}
-    };
-    FSM* fsm = new FSM{transitions, states, StateType::Standing};
-
-    // player input
-    KeyboardInput* input = new KeyboardInput();
-
-    player = new GameObject(Vec<float>{static_cast<float>(level.player_spawn_location.x), static_cast<float>(level.player_spawn_location.y)}, Vec<int>{1,1},  *this, fsm, input, {255, 0, 255, 255});
-    return player;
 }
 
 void World::update(float dt) {
@@ -166,9 +142,16 @@ void World::move_to(Vec<float>& position, const Vec<int>& size, Vec<float>& velo
 }
 
 void World::load_level(const Level &level) {
-    // audio->load_sounds({});
+    audio->load_sounds({});
     for (const auto& [pos, tile_id] : level.tile_locations) {
         tilemap(pos.x, pos.y) = level.tile_types.at(tile_id);
+    }
+
+    // get all enemies
+    for (const auto& [pos, enemy_name] : level.enemy_locations) {
+        GameObject enemy{enemy_name, nullptr, nullptr, {255, 255, 0, 100}};
+        enemy.physics.position = pos;
+        game_objects.push_back(enemy);
     }
 }
 

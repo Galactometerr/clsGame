@@ -1,8 +1,10 @@
 #include "game.h"
-
+#include <iostream>
 #include "asset_manager.h"
 #include "fsm.h"
 #include "input.h"
+#include "keyboard_input.h"
+#include "states.h"
 
 Game::Game(std::string title, int width, int height)
     : audio{}, graphics{title, width, height}, camera{graphics, 64}, dt{1.0 / 60.0}, lag{0.0},
@@ -13,14 +15,15 @@ Game::Game(std::string title, int width, int height)
 
     Level level{"level_1"};
     AssetManager::get_level_details(graphics, level);
-    world = new World(level, audio, events);
-    player = std::unique_ptr<GameObject>(world->create_player(level));
+    create_player();
+    player->physics.position = {static_cast<float>(level.player_spawn_location.x), static_cast<float>(level.player_spawn_location.y)};
+    world = new World(level, audio, player.get(), events);
 
     AssetManager::get_game_object_details("player", graphics, *player);
     player->fsm->current_state->on_enter(*world, *player);
 
     camera.set_location(player->physics.position);
-    // audio.play_sounds("whiplash.mp3", true);
+    audio.play_sounds("whiplash.wav", true);
 }
 
 Game::~Game() {
@@ -33,7 +36,6 @@ Game::~Game() {
 void Game::handle_event(SDL_Event* event) {
     player->input->collect_discrete_event(event);
 }
-
 
 void Game::input() {
     player->input->get_input();
@@ -53,6 +55,10 @@ void Game::update() {
         Vec displacement = 8.0f * player->physics.velocity / (1.0f + L);
         camera.update(player->physics.position + displacement, dt);
         lag -= dt;
+        if (world->end_level) {
+            std::cout << "BYE BRO";
+            this->load_level();
+        }
     }
 }
 
@@ -66,10 +72,52 @@ void Game::render() {
     // draw the player
     camera.render(*player);
 
+    // enemies
+    for (auto& obj : world->game_objects) {
+        camera.render(obj);
+    }
+
     // update
     graphics.update();
 }
 
 void Game::get_events() {
     events["next_level"] = new NextLevel;
+}
+
+void Game::load_level() {
+    std::string level_name = "level_" + std::to_string(++current_level);
+    Level level{level_name};
+    AssetManager::get_level_details(graphics, level);
+
+    // create the world
+    delete world;
+    world = new World(level, audio, player.get(), events);
+
+    // assets for objects
+    for (auto& obj : world->game_objects) {
+        AssetManager::get_game_object_details(obj.obj_name + "-enemy", graphics, obj);
+    }
+
+    player->physics.position = {static_cast<float>(level.player_spawn_location.x), static_cast<float>(level.player_spawn_location.y)};
+    camera.set_location(player->physics.position);
+    audio.play_sounds("whiplash.wav", true);
+}
+
+void Game::create_player() {
+    // Create FSM
+    Transitions transitions = {
+        {{StateType::Silent, Transition::Key_Press}, StateType::Playing},
+        {{StateType::Playing, Transition::Key_Release}, StateType::Silent},
+    };
+    States states = {
+        {StateType::Silent, new Silent()},
+        {StateType::Playing, new Playing()},
+    };
+    FSM* fsm = new FSM{transitions, states, StateType::Silent};
+
+    // player input
+    KeyboardInput* input = new KeyboardInput();
+
+    player = std::make_unique<GameObject>("player", fsm, input, Color{255, 0, 255, 255});
 }

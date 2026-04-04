@@ -11,51 +11,27 @@ bool on_platform(World& world ,GameObject& obj) {
 }
 
 // Standing
-void Standing::on_enter(World&, GameObject& obj) {
+void Silent::on_enter(World&, GameObject& obj) {
     obj.color = {255, 0, 0, 255};
     obj.set_sprite("idle");
-    obj.physics.acceleration.x = 0;
 }
 
-Action* Standing::input(World& world, GameObject& obj, ActionType action_type) {
-    if (action_type == ActionType::Jump) {
-        obj.fsm->transition(Transition::Jump, world, obj);
-        return new Jump();
-    }
-    else if (action_type == ActionType::MoveRight) {
-        obj.fsm->transition(Transition::Move, world, obj);
-        return new MoveRight();
+Action* Silent::input(World& world, GameObject& obj, ActionType action_type) {
+    if (action_type == ActionType::Key_Press) {
+        obj.fsm->transition(Transition::Key_Press, world, obj);
+        return new Key_Press();
     }
     return nullptr;
 }
 
-// InAir
-void InAir::on_enter(World& world, GameObject& obj) {
-    elapsed = cooldown;
-    obj.set_sprite("jumping");
-    obj.color = {0, 0, 255, 255};
-}
-
-void InAir::update(World& world, GameObject& obj, double dt) {
-    elapsed -= dt;
-    if (elapsed <= 0 && on_platform(world, obj)) {
-        obj.fsm->transition(Transition::Stop, world, obj);
-    }
-}
-
-// Running
-void Running::on_enter(World&, GameObject& obj) {
+void Playing::on_enter(World&, GameObject& obj) {
     obj.color = {255, 255, 0, 255};
     obj.set_sprite("walking");
 }
 
-Action* Running::input(World& world, GameObject& obj, ActionType action_type) {
-    if (action_type == ActionType::None) {
-        obj.fsm->transition(Transition::Stop, world, obj);
-    }
-    else if (action_type == ActionType::Jump) {
-        obj.fsm->transition(Transition::Jump, world, obj);
-        return new Jump();
+Action* Playing::input(World& world, GameObject& obj, ActionType action_type) {
+    if (action_type == ActionType::Key_Release) {
+        obj.fsm->transition(Transition::Key_Release, world, obj);
     }
     return nullptr;
 }

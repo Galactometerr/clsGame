@@ -32,4 +32,9 @@ private:
     // events
     Events events;
     void get_events();
+
+    // level help
+    void create_player();
+    int current_level{1};
+    void load_level();
 };

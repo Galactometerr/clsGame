@@ -1,0 +1,55 @@
+{
+    "height": 15,
+    "player_spawn_location": [
+        1,
+        6
+    ],
+    "tile_filenames": [
+        "industrial-tiles.json"
+    ],
+    "tiles": [
+        {
+            "pos": [
+                1,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                2,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                3,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                4,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                5,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                6,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        }
+    ],
+    "width": 31
+}

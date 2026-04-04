@@ -2,9 +2,8 @@
 
 enum class ActionType {
     None,
-    Jump,
-    MoveLeft,
-    MoveRight
+    Key_Press,
+    Key_Release
 };
 
 class World;
@@ -16,10 +15,10 @@ public:
     virtual void perform(World& world, GameObject& obj) = 0;
 };
 
-class Jump : public Action {
+class Key_Press : public Action {
     void perform(World&, GameObject& obj) override;
 };
 
-class MoveRight : public Action {
+class Key_Release : public Action {
     void perform(World&, GameObject& obj) override;
 };

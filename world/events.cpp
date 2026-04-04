@@ -4,5 +4,5 @@
 #include <iostream>
 
 void NextLevel::perform(World &world, GameObject &obj) {
-    std::cout << "larping ahh didy foid\n";
+    world.end_level =  true;
 }

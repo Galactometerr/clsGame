@@ -2,31 +2,32 @@
   "sprites" : [
     {
       "name" : "idle",
-      "filename" : "player_idle.png",
+      "filename" : "F.png",
       "location" : [0,0],
-      "size" : [32, 32],
-      "scale" : 2,
-      "number_of_frames" : 4,
-      "dt_per_frame" : 0.1
+      "size" : [17, 16],
+      "scale" : 4,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
     },
     {
       "name" : "walking",
-      "filename" : "player_walking.png",
-      "location" : [0,0],
-      "size" : [32, 32],
-      "scale" : 2,
-      "number_of_frames" : 6,
-      "dt_per_frame" : 0.1
+      "filename" : "F.png",
+      "location" : [17,0],
+      "size" : [17, 16],
+      "scale" : 4,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
     }
   ],
   "physics" : {
     "position" : [10, 5],
     "velocity" : [0,0],
-    "acceleration": [0, -30],
+    "acceleration": [0, -30.0],
     "gravity" : -30.0,
     "damping" : 0.9,
-    "walk_acceleration": 60.0,
-    "jump_velocity": 20.0,
+    "walk_acceleration": 40.0,
+    "jump_velocity": 10.0,
     "terminal_velocity" : 30.0
-  }
+  },
+  "size": [1,1]
 }

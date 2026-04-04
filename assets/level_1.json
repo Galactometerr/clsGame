@@ -1,8 +1,24 @@
 {
+    "enemies": [
+        {
+            "enemy": "bee",
+            "pos": [
+                2.0,
+                7.0
+            ]
+        },
+        {
+            "enemy": "slime",
+            "pos": [
+                3.0,
+                7.0
+            ]
+        }
+    ],
     "height": 15,
     "player_spawn_location": [
         1,
-        6
+        10
     ],
     "tile_filenames": [
         "industrial-tiles.json"
@@ -10,80 +26,10 @@
     "tiles": [
         {
             "pos": [
-                0,
-                5
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                6
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                7
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                8
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                9
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                10
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                11
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                12
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                0,
-                13
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
                 1,
                 4
             ],
             "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                1,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
         },
         {
             "pos": [
@@ -95,534 +41,86 @@
         {
             "pos": [
                 2,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                3,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                3,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                4,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                4,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                5,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                5,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                6,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                6,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                6,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                7,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                7,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                7,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                8,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                8,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                8,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                9,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                9,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                9,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                10,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                10,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                10,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                11,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                11,
-                8
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                11,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                12,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                12,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                13,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                13,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                14,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                14,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                15,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                15,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                16,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                16,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                16,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                17,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                17,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                17,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                18,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                18,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                18,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                19,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                19,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                19,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                20,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                20,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                20,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                21,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                21,
-                11
-            ],
-            "tile": "industrial-tiles.json:purple_stripe"
-        },
-        {
-            "pos": [
-                21,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                22,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                22,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                23,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                23,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                24,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                24,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                25,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                25,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                26,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                26,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                27,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                27,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                28,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                28,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                29,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                29,
-                14
-            ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
-        },
-        {
-            "pos": [
-                30,
                 5
             ],
             "tile": "industrial-tiles.json:doorway"
         },
         {
             "pos": [
-                30,
-                6
+                3,
+                4
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
-                7
+                4,
+                4
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
-                8
+                5,
+                4
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
+                6,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                7,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                8,
+                4
+            ],
+            "tile": "industrial-tiles.json:orange_warning"
+        },
+        {
+            "pos": [
+                8,
                 9
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:brighter_metal"
         },
         {
             "pos": [
-                30,
-                10
+                9,
+                5
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
-                11
+                9,
+                6
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
-                12
+                9,
+                7
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:orange_warning"
         },
         {
             "pos": [
-                30,
-                13
+                9,
+                8
             ],
-            "tile": "industrial-tiles.json:medium_metal_top_right"
+            "tile": "industrial-tiles.json:brighter_metal"
         }
     ],
     "width": 31

@@ -36,17 +36,17 @@ Audio::~Audio() {
 }
 
 void Audio::load_sounds(const std::unordered_map<std::string, std::string> sound_files) {
-    auto path = std::filesystem::current_path() / "assets" / "whiplash.mp3";
+    auto path = std::filesystem::current_path() / "assets" / "whiplash.wav";
     std::ifstream input(path);
     if (!input) {
         throw std::runtime_error("Could not open: " + path.string());
     }
-    MIX_Audio* effect = MIX_LoadAudio(mixer, reinterpret_cast<const char *>(path.c_str()), true);
+    MIX_Audio* effect = MIX_LoadAudio(mixer, reinterpret_cast<const char *>(path.u8string().c_str()), true);
     if (!effect) {
         std::string msg{SDL_GetError()};
         throw std::runtime_error(msg + "\nUnable to load sound from: " + path.string());
     }
-    sounds["background"] = effect;
+    sounds["whiplash.wav"] = effect;
 }
 
 void Audio::play_sounds(const std::string &sound_name, bool loop_forever_in_background) {
