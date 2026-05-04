@@ -51,12 +51,21 @@ int Graphics::get_texture_id(const std::string& image_filename) {
         // SDL_Texture* texture = IMG_LoadTexture(renderer, image_filename.data());
 
         SDL_Surface* surface = SDL_LoadPNG(image_filename.c_str());
+        if (!surface) {
+            throw std::runtime_error("Could not load texture image '" + image_filename + "': " + SDL_GetError());
+        }
+
         SDL_Texture* texture = SDL_CreateTextureFromSurface(renderer, surface);
         SDL_DestroySurface(surface);
-        SDL_SetTextureScaleMode(texture, SDL_SCALEMODE_NEAREST);
         if (!texture) {
-            throw std::runtime_error(SDL_GetError());
+            throw std::runtime_error("Could not create texture from '" + image_filename + "': " + SDL_GetError());
         }
+
+        if (!SDL_SetTextureScaleMode(texture, SDL_SCALEMODE_NEAREST)) {
+            SDL_DestroyTexture(texture);
+            throw std::runtime_error("Could not set scale mode for '" + image_filename + "': " + SDL_GetError());
+        }
+
         // register new texture
         int texture_id = textures.size();
         texture_ids[image_filename] = texture_id;
@@ -81,4 +90,53 @@ void Graphics::draw_sprite(const Vec<float> &pixel, const Sprite &sprite) {
     SDL_Texture* texture = textures.at(sprite.texture_id);
     SDL_FlipMode flip = sprite.flip ? SDL_FLIP_HORIZONTAL : SDL_FLIP_NONE;
     SDL_RenderTextureRotated(renderer, texture, &image_pixels, &screen_pixels, sprite.angle, &center, flip);
+}
+
+void Graphics::draw_fullscreen_texture(int texture_id) {
+    SDL_Texture* texture = textures.at(texture_id);
+    SDL_FRect dst{0.0f, 0.0f, static_cast<float>(width), static_cast<float>(height)};
+    SDL_RenderTexture(renderer, texture, nullptr, &dst);
+}
+
+SDL_Texture* Graphics::load_texture(const std::string& image_filename) {
+    SDL_Surface* surface = SDL_LoadPNG(image_filename.c_str());
+    if (!surface) {
+        throw std::runtime_error("Could not load texture image '" + image_filename + "': " + SDL_GetError());
+    }
+
+    SDL_Texture* texture = SDL_CreateTextureFromSurface(renderer, surface);
+    SDL_DestroySurface(surface);
+    if (!texture) {
+        throw std::runtime_error("Could not create texture from '" + image_filename + "': " + SDL_GetError());
+    }
+
+    if (!SDL_SetTextureScaleMode(texture, SDL_SCALEMODE_NEAREST)) {
+        SDL_DestroyTexture(texture);
+        throw std::runtime_error("Could not set scale mode for '" + image_filename + "': " + SDL_GetError());
+    }
+
+    return texture;
+}
+
+void Graphics::destroy_texture(SDL_Texture* texture) {
+    if (texture != nullptr) {
+        SDL_DestroyTexture(texture);
+    }
+}
+
+void Graphics::draw_texture(SDL_Texture* texture, const SDL_FRect& dst) {
+    if (texture == nullptr) {
+        return;
+    }
+
+    SDL_RenderTexture(renderer, texture, nullptr, &dst);
+}
+
+void Graphics::draw_fullscreen_texture(SDL_Texture* texture) {
+    if (texture == nullptr) {
+        return;
+    }
+
+    SDL_FRect dst{0.0f, 0.0f, static_cast<float>(width), static_cast<float>(height)};
+    SDL_RenderTexture(renderer, texture, nullptr, &dst);
 }

@@ -1,10 +1,12 @@
 #pragma once
 #include <utility>
 #include <map>
+#include <vector>
 #include "vec.h"
 #include "graphics.h"
 #include "physics.h"
 #include "animated_sprite.h"
+#include "tilemap.h"
 
 class World;
 class FSM;
@@ -32,5 +34,5 @@ public:
     Sprites sprites;
     Sprite sprite;
     std::string sprite_name;
-    bool playing;
+    int points{0};
 };

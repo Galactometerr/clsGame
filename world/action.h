@@ -2,8 +2,22 @@
 
 enum class ActionType {
     None,
-    Key_Press,
-    Key_Release
+    XXXX,
+    DXXX,
+    DFXX,
+    DFJX,
+    DFJK,
+    DFXK,
+    DXJX,
+    DXJK,
+    DXXK,
+    XFXX,
+    XFJX,
+    XFJK,
+    XFXK,
+    XXJX,
+    XXJK,
+    XXXK
 };
 
 class World;
@@ -15,10 +29,66 @@ public:
     virtual void perform(World& world, GameObject& obj) = 0;
 };
 
-class Key_Press : public Action {
+class XXXX : public Action {
     void perform(World&, GameObject& obj) override;
 };
 
-class Key_Release : public Action {
+class DXXX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DFXX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DFJX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DFJK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DFXK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DXJX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DXJK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class DXXK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XFXX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XFJX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XFJK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XFXK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XXJX : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XXJK : public Action {
+    void perform(World&, GameObject& obj) override;
+};
+
+class XXXK : public Action {
     void perform(World&, GameObject& obj) override;
 };

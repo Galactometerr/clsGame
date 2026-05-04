@@ -35,18 +35,20 @@ Audio::~Audio() {
     SDL_Quit();
 }
 
-void Audio::load_sounds(const std::unordered_map<std::string, std::string> sound_files) {
-    auto path = std::filesystem::current_path() / "assets" / "whiplash.wav";
-    std::ifstream input(path);
-    if (!input) {
-        throw std::runtime_error("Could not open: " + path.string());
+void Audio::load_sounds(const std::unordered_map<std::string, std::string>& sound_files) {
+    for (const auto& [sound_name, filename] : sound_files) {
+        auto path = std::filesystem::current_path() / "assets" / filename;
+        std::ifstream input(path);
+        if (!input) {
+            throw std::runtime_error("Could not open: " + path.string());
+        }
+        MIX_Audio* effect = MIX_LoadAudio(mixer, reinterpret_cast<const char *>(path.u8string().c_str()), true);
+        if (!effect) {
+            std::string msg{SDL_GetError()};
+            throw std::runtime_error(msg + "\nUnable to load sound from: " + path.string());
+        }
+        sounds[sound_name] = effect;
     }
-    MIX_Audio* effect = MIX_LoadAudio(mixer, reinterpret_cast<const char *>(path.u8string().c_str()), true);
-    if (!effect) {
-        std::string msg{SDL_GetError()};
-        throw std::runtime_error(msg + "\nUnable to load sound from: " + path.string());
-    }
-    sounds["whiplash.wav"] = effect;
 }
 
 void Audio::play_sounds(const std::string &sound_name, bool loop_forever_in_background) {
@@ -70,3 +72,25 @@ void Audio::play_sounds(const std::string &sound_name, bool loop_forever_in_back
     }
 }
 
+void Audio::play_background(const std::string& sound_name, bool loop) {
+    auto sound = sounds.find(sound_name);
+    if (sound == sounds.end()) {
+        throw std::runtime_error("Could not find sound: " + sound_name);
+    }
+
+    SDL_PropertiesID props = SDL_CreateProperties();
+    SDL_SetNumberProperty(props, MIX_PROP_PLAY_LOOPS_NUMBER, loop ? -1 : 0);
+    MIX_SetTrackAudio(background_music, sound->second);
+
+    if (!MIX_PlayTrack(background_music, props)) {
+        std::string msg{SDL_GetError()};
+        throw std::runtime_error(msg + "\nUnable to play sound from: " + sound_name);
+    }
+}
+
+void Audio::stop_background(Sint64 fade_out_frames) {
+    if (!MIX_StopTrack(background_music, fade_out_frames)) {
+        std::string msg{SDL_GetError()};
+        throw std::runtime_error(msg + "\nUnable to stop background track");
+    }
+}

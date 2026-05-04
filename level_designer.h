@@ -14,11 +14,14 @@ public:
     void save();
 
 private:
+    inline static constexpr float NOTE_SNAP = 0.25f;
+
     Graphics graphics;
     Tilemap tilemap;
     Level level;
 
     Vec<int> selected_tile{-1, -1};
+    Vec<float> selected_note_position{-1.0f, -1.0f};
     int y_min{0};
     int x_min{0};
     std::vector<std::string> palette_ids;
@@ -40,4 +43,7 @@ private:
     void update_tilemap();
     void place_player();
     void place_enemy(std::string enemy_name);
+    static float snap_to_step(float value, float step);
+    Vec<float> screen_to_note_position(float mouse_x, float mouse_y) const;
+    Vec<float> note_to_screen(const Vec<float>& note_position) const;
 };

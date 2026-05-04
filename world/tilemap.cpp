@@ -1,6 +1,9 @@
 #include "tilemap.h"
+#include "world.h"
 #include <stdexcept>
 #include <sstream>
+
+#include "game_object.h"
 
 Tilemap::Tilemap(int width, int height)
     : width{width}, height{height}, tiles(width*height) {
@@ -30,3 +33,13 @@ Tile& Tilemap::operator()(int x, int y) {
     check_bounds(x, y);
     return tiles.at(x + y*width);
 }
+
+bool Tilemap::contains(int x, int y) const {
+    return x >= 0 && x < width && y >= 0 && y < height;
+}
+
+// bool Tilemap::contains_note(float x, float y, World& world) {
+//     for (auto obj : world.game_objects) {
+//         return obj->physics.position == Vec<float>{x, y};
+//     }
+// }

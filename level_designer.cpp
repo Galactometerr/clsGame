@@ -1,5 +1,6 @@
 #include "level_designer.h"
 #include "asset_manager.h"
+#include <cmath>
 
 const int TILESIZE = 64;
 const int VISIBLE_MAP_WIDTH = 14;
@@ -34,6 +35,9 @@ void LevelDesigner::update_title() {
     if (selected_tile.x >= 0 && selected_tile.y >= 0) {
         title += " - selected: (" + std::to_string(selected_tile.x) + ", " + std::to_string(selected_tile.y) + ")";
     }
+    if (selected_note_position.x >= 0.0f && selected_note_position.y >= 0.0f) {
+        title += " note: (" + std::to_string(selected_note_position.x) + ", " + std::to_string(selected_note_position.y) + ")";
+    }
 
     graphics.set_title(title);
 }
@@ -53,9 +57,11 @@ void LevelDesigner::handle_event(SDL_Event *event) {
 
             if (tilemap_x >= 0 && tilemap_x < tilemap.width && tilemap_y >= 0  && tilemap_y < tilemap.height) {
                 selected_tile = {tilemap_x, tilemap_y};
+                selected_note_position = screen_to_note_position(mouse_x, mouse_y);
             }
             else {
                 selected_tile = {-1, -1};
+                selected_note_position = {-1.0f, -1.0f};
             }
             update_title();
             update_tilemap();
@@ -83,6 +89,7 @@ void LevelDesigner::input() {
 
     if ((keys[SDL_SCANCODE_DELETE] || keys[SDL_SCANCODE_BACKSPACE]) && selected_tile.x >= 0 && selected_tile.y >= 0) {
         tilemap(selected_tile.x, selected_tile.y) = Tile{};
+        level.enemy_locations.erase(selected_note_position);
     }
     // RGUI & LGUI for CMD on mac
     if (keys[SDL_SCANCODE_S] && (keys[SDL_SCANCODE_LCTRL] || keys[SDL_SCANCODE_RCTRL] || keys[SDL_SCANCODE_LGUI] || keys[SDL_SCANCODE_RGUI])) {
@@ -91,11 +98,8 @@ void LevelDesigner::input() {
     if (keys[SDL_SCANCODE_P]) {
         place_player();
     }
-    if (keys[SDL_SCANCODE_1]) {
-        place_enemy("bee");
-    }
-    if (keys[SDL_SCANCODE_2]) {
-        place_enemy("slime");
+    if (keys[SDL_SCANCODE_X]) { // Qu: right click?
+        place_enemy("note");
     }
 
     // timer for scrolling
@@ -150,14 +154,35 @@ void LevelDesigner::render() {
                 if (level.player_spawn_location.x == tilemap_x && level.player_spawn_location.y == tilemap_y) {
                     graphics.draw(rect, {255, 0, 255, 100}, true);
                 }
-
-                // draw transparent yellow if there is an enemy
-                if (level.enemy_locations.contains({static_cast<float>(tilemap_x), static_cast<float>(tilemap_y)})) {
-                    // draw enemy (enemy_name)
-                    graphics.draw(rect, {255, 222, 33, 100});
-                }
             }
         }
+    }
+
+    for (const auto& [pos, enemy_name] : level.enemy_locations) {
+        (void)enemy_name;
+
+        float visible_x = pos.x - static_cast<float>(x_min);
+        float visible_y = pos.y - static_cast<float>(y_min);
+        if (visible_x < -0.5f || visible_x > VISIBLE_MAP_WIDTH - 0.5f ||
+            visible_y < -0.5f || visible_y > VISIBLE_MAP_HEIGHT - 0.5f) {
+            continue;
+        }
+
+        Vec<float> screen = note_to_screen(pos);
+        SDL_FRect note_rect{screen.x - 8.0f, screen.y - 8.0f, 16.0f, 16.0f};
+        graphics.draw(note_rect, {255, 222, 33, 180}, true);
+
+        if (pos == selected_note_position) {
+            SDL_FRect outline{screen.x - 11.0f, screen.y - 11.0f, 22.0f, 22.0f};
+            graphics.draw(outline, {255, 255, 255, 255}, false);
+        }
+    }
+
+    if (selected_note_position.x >= 0.0f && selected_note_position.y >= 0.0f &&
+        !level.enemy_locations.contains(selected_note_position)) {
+        Vec<float> screen = note_to_screen(selected_note_position);
+        SDL_FRect preview{screen.x - 6.0f, screen.y - 6.0f, 12.0f, 12.0f};
+        graphics.draw(preview, {0, 255, 255, 200}, false);
     }
 
 
@@ -213,5 +238,32 @@ void LevelDesigner::place_player() {
 }
 
 void LevelDesigner::place_enemy(std::string enemy_name) {
-    level.enemy_locations[{static_cast<float>(selected_tile.x), static_cast<float>(selected_tile.y)}] = enemy_name;
+    if (selected_note_position.x < 0.0f || selected_note_position.y < 0.0f) {
+        return;
+    }
+
+    level.enemy_locations[selected_note_position] = enemy_name;
+}
+
+float LevelDesigner::snap_to_step(float value, float step) {
+    return std::round(value / step) * step;
+}
+
+Vec<float> LevelDesigner::screen_to_note_position(float mouse_x, float mouse_y) const {
+    float local_x = (mouse_x - display_rect.x) / TILESIZE;
+    float local_y = (mouse_y - display_rect.y) / TILESIZE;
+
+    float world_x = static_cast<float>(x_min) + local_x - 0.5f;
+    float world_y = static_cast<float>(y_min + VISIBLE_MAP_HEIGHT) - local_y - 0.5f;
+
+    return {
+        snap_to_step(world_x, NOTE_SNAP),
+        snap_to_step(world_y, NOTE_SNAP)
+    };
+}
+
+Vec<float> LevelDesigner::note_to_screen(const Vec<float>& note_position) const {
+    float screen_x = display_rect.x + (note_position.x - static_cast<float>(x_min) + 0.5f) * TILESIZE;
+    float screen_y = display_rect.y + (static_cast<float>(y_min + VISIBLE_MAP_HEIGHT) - note_position.y - 0.5f) * TILESIZE;
+    return {screen_x, screen_y};
 }

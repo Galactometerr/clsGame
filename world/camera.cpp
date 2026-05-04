@@ -90,10 +90,24 @@ void Camera::render(const Vec<float>& position, const Sprite& sprite) const {
     graphics.draw_sprite(pixel, sprite);
 }
 
-
 void Camera::render(const GameObject& obj) const {
     if (grid_toggle.on) {
         render(obj.physics.position, obj.color);
     }
     render(obj.physics.position, obj.sprite);
 }
+
+void Camera::render(const GameObject& obj, const Vec<float>& screen_offset) const {
+    Vec<float> pixel = world_to_screen(obj.physics.position);
+    pixel += screen_offset;
+
+    if (grid_toggle.on) {
+        Vec<float> box = pixel - Vec<float>{tilesize / 2, tilesize / 2};
+        SDL_FRect rect{box.x, box.y, tilesize, tilesize};
+        graphics.draw(rect, obj.color, false);
+    }
+
+    pixel.y += tilesize / 2;
+    graphics.draw_sprite(pixel, obj.sprite);
+}
+

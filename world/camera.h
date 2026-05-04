@@ -23,6 +23,7 @@ public:
     void render(const Tilemap& tilemap) const;
     void render(const Vec<float>& position, const Sprite& sprite) const;
     void render(const GameObject& obj) const;
+    void render(const GameObject& obj, const Vec<float>& screen_offset) const;
 
 private:
     Graphics& graphics;

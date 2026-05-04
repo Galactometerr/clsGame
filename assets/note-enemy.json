@@ -1,0 +1,32 @@
+{
+  "sprites" : [
+    {
+      "name" : "active",
+      "filename" : "note_texture.png",
+      "location" : [0, 0],
+      "size" : [64, 64],
+      "scale" : 1,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "played",
+      "filename" : "explosion.png",
+      "location" : [0, 0],
+      "size" : [48, 48],
+      "scale" : 1.5,
+      "number_of_frames" : 10,
+      "dt_per_frame" : 0.1
+    }
+  ],
+  "physics" : {
+    "velocity": [0, -3],
+    "acceleration" : [0, -3],
+    "gravity": -5.0,
+    "damping": 0.9,
+    "walk_acceleration": 0.0,
+    "jump_velocity": 0.0,
+    "terminal_velocity": 5.0
+  },
+  "size": [1,1]
+}

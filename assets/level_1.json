@@ -1,127 +1,3634 @@
 {
-    "enemies": [
-        {
-            "enemy": "bee",
-            "pos": [
-                2.0,
-                7.0
-            ]
-        },
-        {
-            "enemy": "slime",
-            "pos": [
-                3.0,
-                7.0
-            ]
-        }
-    ],
-    "height": 15,
-    "player_spawn_location": [
-        1,
-        10
-    ],
-    "tile_filenames": [
-        "industrial-tiles.json"
-    ],
-    "tiles": [
-        {
-            "pos": [
-                1,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                2,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                2,
-                5
-            ],
-            "tile": "industrial-tiles.json:doorway"
-        },
-        {
-            "pos": [
-                3,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                4,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                5,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                6,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                7,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                8,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                8,
-                9
-            ],
-            "tile": "industrial-tiles.json:brighter_metal"
-        },
-        {
-            "pos": [
-                9,
-                5
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                9,
-                6
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                9,
-                7
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                9,
-                8
-            ],
-            "tile": "industrial-tiles.json:brighter_metal"
-        }
-    ],
-    "width": 31
+    "enemies":  [
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    11
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    19
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    26.3034
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    32.9708
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    39.0576
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    44.6144
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    49.6873
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    54.3184
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    58.5463
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    62.4061
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    65.9297
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    69.1465
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    72.0832
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    74.7641
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    77.2116
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    79.446
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    81.4858
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    83.348
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    85.048
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    86.6
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    88.0169
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    89.3104
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    90.4912
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    91.5692
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    92.5534
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    93.4518
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    94.272
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    95.0208
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    95.7044
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    96.3284
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    96.8982
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    97.4183
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    97.8931
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    98.3265
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    98.7223
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    99.0835
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    99.4133
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    99.7144
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    99.9893
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    100
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    100.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    100.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    100.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    101
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    101.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    101.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    101.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    102
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    102.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    102.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    102.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    103
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    103.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    103.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    103.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    104
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    104.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    104.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    104.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    105
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    105.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    105.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    105.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    106
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    106.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    106.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    106.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    107
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    107.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    107.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    107.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    108
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    108.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    108.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    108.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    109
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    109.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    109.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    109.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    110
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    110.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    110.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    110.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    111
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    111.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    111.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    111.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    112
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    112.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    112.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    112.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    113
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    113.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    113.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    113.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    114
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    114.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    114.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    114.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    115
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    115.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    115.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    115.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    116
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    116.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    116.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    116.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    117
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    117.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    117.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    117.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    118
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    118.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    118.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    118.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    119
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    119.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    119.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    119.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    120
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    120.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    120.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    120.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    121
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    121.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    121.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    121.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    122
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    122.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    122.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    122.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    123
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    123.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    123.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    123.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    124
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    124.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    124.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    124.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    125
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    125.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    125.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    125.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    126
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    126.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    126.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    126.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    127
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    127.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    127.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    127.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    128
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    128.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    128.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    128.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    129
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    129.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    129.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    129.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    130
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    130.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    130.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    130.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    131
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    131.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    131.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    131.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    132
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    132.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    132.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    132.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    133
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    133.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    133.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    133.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    134
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    134.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    134.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    134.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    135
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    135.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    135.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    135.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    136
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    136.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    136.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    136.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    137
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    137.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    137.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    137.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    138
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    138.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    138.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    138.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    139
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    139.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    139.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    139.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    140
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    140.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    140.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    140.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    141
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    141.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    141.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    141.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    142
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    142.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    142.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    142.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    143
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    143.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    143.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    143.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    144
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    144.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    144.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    144.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    145
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    145.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    145.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    145.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    146
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    146.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    146.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    146.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    147
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    147.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    147.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    147.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    148
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    148.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    148.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    148.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    149
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    149.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    149.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    149.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    150
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    150.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    150.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    150.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    151
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    151.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    151.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    151.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    152
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    152.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    152.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    152.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    153
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    153.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    153.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    153.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    154
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    154.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    154.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    154.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    155
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    155.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    155.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    155.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    156
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    156.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    156.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    156.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    157
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    157.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    157.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    157.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    158
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    158.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    158.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    158.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    159
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    159.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    159.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    159.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    160
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    160.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    160.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    160.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    161
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    161.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    161.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    161.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    162
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    162.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    162.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    162.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    163
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    163.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    163.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    163.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    164
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    164.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    164.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    164.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    165
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    165.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    165.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    165.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    166
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    166.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    166.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    166.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    167
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    167.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    167.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    167.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    168
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    168.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    168.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    168.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    169
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    169.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    169.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    169.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    170
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    170.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    170.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    170.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    171
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    171.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    171.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    171.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    172
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    172.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    172.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    172.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    173
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    173.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    173.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    173.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    174
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    174.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    174.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    174.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    175
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    175.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    175.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    175.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    176
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    176.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    176.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    176.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    177
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    177.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    177.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    177.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    178
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    178.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    178.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    178.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    179
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    179.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    179.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    179.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    180
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    180.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    180.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    180.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    181
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    181.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    181.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    181.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    182
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    182.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    182.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    182.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    183
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    183.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    183.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    183.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    184
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    184.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    184.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    184.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    185
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    185.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    185.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    185.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    186
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    186.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    186.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    186.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    187
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    187.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    187.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    187.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    188
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    188.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    188.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    188.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    189
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    189.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    189.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    189.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    190
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    190.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    190.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    190.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    191
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    191.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    191.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    191.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    192
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    192.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    192.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    192.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    193
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    193.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    193.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    193.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    194
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    194.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    194.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    194.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    195
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    195.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    195.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    195.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    196
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    196.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    196.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    196.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    197
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    197.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    197.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    197.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    198
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    198.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    198.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    198.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    199
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    199.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    199.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    199.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    200
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    200.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    200.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    200.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    201
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    201.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    201.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    201.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    202
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    202.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    202.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    202.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    203
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    203.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    203.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    203.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    204
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    204.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    204.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    204.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    205
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    205.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    205.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    205.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    206
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    206.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    206.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    206.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    207
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    207.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    207.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    207.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    208
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    208.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    208.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    208.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    209
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    209.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    209.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    209.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    210
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    210.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    210.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    210.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    211
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    211.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    211.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    211.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    212
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    212.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    212.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    212.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    213
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    213.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    213.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    213.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    214
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    214.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    214.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    214.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    215
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    215.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    215.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    215.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    216
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    216.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    216.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    216.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    217
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    217.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    217.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    217.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    218
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    218.25
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    218.5
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    8,
+                                    218.75
+                                ]
+                    },
+                    {
+                        "enemy":  "note",
+                        "pos":  [
+                                    10,
+                                    219
+                                ]
+                    }
+                ],
+    "height":  400,
+    "player_spawn_location":  [
+                                  9,
+                                  6
+                              ],
+    "tile_filenames":  [
+                           "industrial-tiles.json"
+                       ],
+    "tiles":  [
+                  {
+                      "pos":  [
+                                  9,
+                                  8
+                              ],
+                      "tile":  "industrial-tiles.json:brighter_metal"
+                  }
+              ],
+    "width":  20
 }

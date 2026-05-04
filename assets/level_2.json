@@ -1,55 +1,490 @@
 {
-    "height": 15,
+    "enemies": [
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                20.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                26.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                27.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                29.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                34.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                35.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                37.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                42.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                43.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                45.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                50.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                51.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                53.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                61.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                65.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                69.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                73.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                77.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                81.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                85.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                89.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                93.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                98.5
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                101.5
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                104.5
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                7.0,
+                107.5
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                17.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                24.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                32.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                40.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                48.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                60.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                62.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                64.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                66.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                68.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                70.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                72.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                74.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                76.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                78.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                80.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                82.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                84.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                86.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                88.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                90.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                92.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                94.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                98.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                99.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                101.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                102.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                104.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                105.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                107.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                108.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                17.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                24.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                28.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                32.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                40.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                48.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                58.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                11.0,
+                20.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                11.0,
+                36.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                11.0,
+                44.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                11.0,
+                52.0
+            ]
+        }
+    ],
+    "height": 400,
     "player_spawn_location": [
-        1,
+        9,
         6
     ],
     "tile_filenames": [
         "industrial-tiles.json"
     ],
-    "tiles": [
-        {
-            "pos": [
-                1,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                2,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                3,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                4,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                5,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        },
-        {
-            "pos": [
-                6,
-                4
-            ],
-            "tile": "industrial-tiles.json:orange_warning"
-        }
-    ],
-    "width": 31
+    "tiles": [],
+    "width": 20
 }

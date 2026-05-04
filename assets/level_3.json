@@ -1,0 +1,161 @@
+{
+    "enemies": [
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                936.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                941.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                943.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                949.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                8.0,
+                951.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                936.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                937.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                938.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                939.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                940.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                941.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                942.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                943.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                944.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                945.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                946.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                947.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                948.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                949.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                950.0
+            ]
+        },
+        {
+            "enemy": "note",
+            "pos": [
+                10.0,
+                951.0
+            ]
+        }
+    ],
+    "height": 1000,
+    "player_spawn_location": [
+        9,
+        6
+    ],
+    "tile_filenames": [
+        "industrial-tiles.json"
+    ],
+    "tiles": [],
+    "width": 20
+}

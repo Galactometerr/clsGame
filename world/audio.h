@@ -14,8 +14,12 @@ public:
     Audio();
     ~Audio();
 
-    void load_sounds(const std::unordered_map<std::string, std::string> sound_files);
+    void load_sounds(const std::unordered_map<std::string, std::string>& sound_files);
     void play_sounds(const std::string& sound_name, bool loop_forever_in_background = false);
+
+    void play_background(const std::string& sound_name, bool loop = false);
+    void stop_background(Sint64 fade_out_frames = 0);
+
 
 private:
     SDL_AudioDeviceID device;

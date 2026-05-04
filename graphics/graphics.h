@@ -20,6 +20,14 @@ public:
     void update();
     void set_title(const std::string& title);
 
+    SDL_Texture* load_texture(const std::string& image_filename);
+    void destroy_texture(SDL_Texture* texture);
+    void draw_texture(SDL_Texture* texture, const SDL_FRect& dst);
+    void draw_fullscreen_texture(SDL_Texture* texture);
+
+
+    void draw_fullscreen_texture(int texture_id);
+
     int get_texture_id(const std::string& image_filename);
     void draw_sprite(const Vec<float>& pixel, const Sprite& sprite);
 

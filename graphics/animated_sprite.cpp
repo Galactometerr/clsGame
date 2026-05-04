@@ -1,4 +1,5 @@
 #include "animated_sprite.h"
+#include <stdexcept>
 
 AnimatedSprite::AnimatedSprite(const std::vector<Sprite>& sprites, double dt_per_frame, int starting_frame)
     : sprites{sprites}, dt_per_frame{dt_per_frame}, time{0}, current_frame{starting_frame}{}
@@ -10,7 +11,7 @@ void AnimatedSprite::flip(bool flip) {
 }
 
 void AnimatedSprite::update(double dt) {
-    if (dt_per_frame < 0) return;
+    if (dt_per_frame < 0 || sprites.empty()) return;
 
     time += dt;
     if (time >= dt_per_frame) {
@@ -25,6 +26,9 @@ void AnimatedSprite::reset() {
 }
 
 Sprite AnimatedSprite::get_sprite() {
+    if (sprites.empty()) {
+        throw std::runtime_error("AnimatedSprite has no frames");
+    }
     return sprites.at(current_frame);
 }
 

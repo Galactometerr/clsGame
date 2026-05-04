@@ -1,6 +1,5 @@
 #pragma once
 #include <vector>
-
 #include "sprite.h"
 
 class Tile {
@@ -11,6 +10,13 @@ public:
     std::string event_name;
 };
 
+struct Background {
+    std::string filename;
+    float scale;
+    float distance;
+    Sprite sprite;
+};
+
 class Tilemap {
 public:
     Tilemap(int width, int height);
@@ -18,6 +24,9 @@ public:
     // access tiles
     const Tile& operator()(int x, int y) const;
     Tile& operator()(int x, int y);
+    bool contains(int x, int y) const;
+
+    // bool contains_note(float x, float y, World& world);
 
     const int width;
     const int height;

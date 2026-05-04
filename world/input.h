@@ -12,5 +12,5 @@ public:
     virtual void get_input() = 0;
     virtual void handle_input(World& world, GameObject& obj) = 0;
 
-    ActionType next_action_type = ActionType::None;
+    ActionType next_action_type = ActionType::XXXX;
 };

@@ -9,7 +9,7 @@ SDL_AppResult SDL_AppInit(void **appstate, int, char*[]) {
         return SDL_APP_FAILURE;
     }
 
-    auto game = new Game("Cool Game", 1280, 720);
+    auto game = new Game("Whiplash: The Game", 1280, 720);
     *appstate = game;
 
     return SDL_APP_CONTINUE;

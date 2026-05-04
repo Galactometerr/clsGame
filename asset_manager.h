@@ -66,9 +66,11 @@ inline void from_json(const nlohmann::json& j, Level& level) {
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Sprite, name, filename, location, size, scale, dt_per_frame, number_of_frames);
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Physics, velocity, acceleration, gravity, damping, walk_acceleration, jump_velocity, terminal_velocity);
 NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Tile, sprite, event_name, blocking);
+NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE(Background, filename, scale, distance);
 
 namespace AssetManager {
     void get_game_object_details(const std::string& name, Graphics& graphics, GameObject& obj);
     void get_level_details(Graphics& graphics, Level& level);
     void update_level_details(const Level& level);
+
 }

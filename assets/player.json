@@ -1,20 +1,146 @@
 {
   "sprites" : [
     {
-      "name" : "idle",
-      "filename" : "F.png",
+      "name" : "----",
+      "filename" : "----.png",
       "location" : [0,0],
-      "size" : [17, 16],
-      "scale" : 4,
+      "size" : [92, 32],
+      "scale" : 3.6,
       "number_of_frames" : 1,
       "dt_per_frame" : 0.0
     },
     {
-      "name" : "walking",
-      "filename" : "F.png",
-      "location" : [17,0],
-      "size" : [17, 16],
-      "scale" : 4,
+      "name" : "D---",
+      "filename" : "D---.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "DF--",
+      "filename" : "DF--.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "DFJ-",
+      "filename" : "DFJ-.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "DFJK",
+      "filename" : "DFJK.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "DF-K",
+      "filename" : "DF-K.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "D-J-",
+      "filename" : "D-J-.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "D-JK",
+      "filename" : "D-JK.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "D--K",
+      "filename" : "D--K.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "-F--",
+      "filename" : "-F--.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "-FJ-",
+      "filename" : "-FJ-.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "-FJK",
+      "filename" : "-FJK.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "-F-K",
+      "filename" : "-F-K.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "--J-",
+      "filename" : "--J-.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "--JK",
+      "filename" : "--JK.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
+      "number_of_frames" : 1,
+      "dt_per_frame" : 0.0
+    },
+    {
+      "name" : "---K",
+      "filename" : "---K.png",
+      "location" : [0,0],
+      "size" : [92, 32],
+      "scale" : 3.6,
       "number_of_frames" : 1,
       "dt_per_frame" : 0.0
     }
@@ -22,12 +148,12 @@
   "physics" : {
     "position" : [10, 5],
     "velocity" : [0,0],
-    "acceleration": [0, -30.0],
-    "gravity" : -30.0,
+    "acceleration": [0, 0.0],
+    "gravity" : 0.0,
     "damping" : 0.9,
     "walk_acceleration": 40.0,
     "jump_velocity": 10.0,
     "terminal_velocity" : 30.0
   },
-  "size": [1,1]
+  "size": [5,1]
 }
